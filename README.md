@@ -270,6 +270,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 <div align="center">
 
-Made with ❤️ by [SignerLabs](https://github.com/signerlabs)
+Made with ❤️ by [SignerLabs](https://github.com/signerlabs) — ship faster, ship Swift.
 
 </div>
